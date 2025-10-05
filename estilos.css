@@ -1,0 +1,75 @@
+body {
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  background:
+    linear-gradient(80deg, rgba(156, 50, 126, 0.6), rgba(129, 8, 50, 0.6)),
+    linear-gradient(to right, #004E92, #000428);
+  background-blend-mode: screen;
+}
+
+h1, h2 {
+  font-family:'Courier New', Courier, monospace;
+  font-size: 40px;
+  text-align: center;
+  color: antiquewhite; 
+  padding-top: 50pxpx;
+  padding-bottom: 40px;
+}
+h3{
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  text-align: center;
+  color: antiquewhite;
+  padding-bottom: 30px;
+}
+h4{
+  font-family:'Courier New', Courier, monospace;
+  text-align: center;
+  color: rgb(225, 141, 30);
+  padding-bottom: 30px;
+}
+
+button {
+  background-color: rgb(225, 141, 30);
+  color: antiquewhite;
+  border: 8px;
+  padding: 10px 100px;
+  border-radius: 10px;
+  font-family:'Courier New', Courier, monospace;
+  font-size: large;
+  cursor: pointer;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #05180d;
+}
+
+.canciones{
+  width: 600px;
+  height: 300px;
+  padding-bottom: 40px;
+
+}
+.carrusel a {
+  display: block;
+  flex: 0 0 100%;
+}
+
+.carrusel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.carrusel img {
+  width: 400px;
+  height: 630px;
+  scroll-snap-align: center;
+  flex: 0 0 100%;
+  display: block;
+}

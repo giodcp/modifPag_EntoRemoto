@@ -12,7 +12,7 @@ h1, h2 {
   font-family:'Courier New', Courier, monospace;
   font-size: 40px;
   text-align: center;
-  color: antiquewhite; 
+  color: #1db954;
   padding-top: 50pxpx;
   padding-bottom: 40px;
 }
@@ -57,19 +57,20 @@ button:hover {
 }
 .carrusel a {
   display: block;
-  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
 }
 
 .carrusel {
-  display: flex;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
 }
 
 .carrusel img {
-  width: 400px;
-  height: 630px;
-  scroll-snap-align: center;
-  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   display: block;
 }

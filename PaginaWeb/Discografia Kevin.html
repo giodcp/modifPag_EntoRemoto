@@ -1,19 +1,93 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>Kevin Kaarl</title>
-        <link href="https://fonts.googleapis.com/css2?family=Lato&family=Montserrat&family=Open+Sans&family=Poppins&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="estilos.css">
-    </head>
-    <body>
-        <h1>Kevin Kaarl: De promesa del folk a ícono de la música mexicana</h1>
-        <p>Kevin Eduardo Hernández Carlos, conocido artísticamente como Kevin Kaarl, es un cantautor y músico mexicano que se ha posicionado como una de las figuras más relevantes de la escena del folk y la música alternativa en español. Nacido el 15 de mayo de 2000 en Meoqui, Chihuahua, Kaarl ha cautivado a una audiencia global con su voz grave y rasposa, y sus letras melancólicas que exploran el amor, el desamor y la introspección.
-        </p>
-        <br></br>
-        <p>
-        Desde una edad temprana, Kaarl mostró interés por la música. Creció en un entorno donde la música regional norteña era una presencia constante. Sus primeros pasos formales en la música los dio en la escuela, donde aprendió a tocar la flauta traversa y a leer partituras. Más tarde, una guitarra regalada por su abuelo se convertiría en su principal herramienta de composición.
-        </p>
-        <h2>Trayectoria Musical</h2>
-        <img src="imgArtistas/kevin2.png" alt="el kevin2">
-    </body>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Perfil de artista - Kevin Kaarl (ejemplo)</title>
+  <link rel="stylesheet" href="estiloKevin.css" />
+</head>
+<body>
+  <main class="artist-page">
+    <header class="artist-hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <img class="artist-photo" src="imgArtistas/kevin2.png" alt="primera img kevin"/>
+        <div class="artist-meta">
+          <h1 class="artist-name">Kevin Kaarl</h1>
+          <p>Kevin Eduardo Hernández Carlos, ​más conocido como Kevin Kaarl, es un cantante, guitarrista, compositor y músico mexicano. Se especializa en el género de música folk</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="releases">
+      <h2 class="section-title">Lanzamientos</h2>
+      <ul class="release-list">
+        <!-- Albumnes -->
+        <li class="release-item">
+  <img class="release-cover" src="imgArtistas/albumUltrasodade.jfif" alt="ULTRA SODADE" />
+  <div class="release-info">
+    <strong class="release-title">ULTRA SODADE</strong>
+    <span class="release-meta">Álbum • 2025</span>
+    <div class="album-details">
+      <p>Ultra Sodade es el tercer álbum de estudio del cantante y compositor mexicano Kevin Kaarl, se lanzó de forma independiente el 14 de febrero de 2025. Consta de 13 pistas originales escritas por Kaarl.</p>
+      <p>Duración total: 42 min.</p>
+    </div>
+  </div>
+  <button class="release-play">▶</button>
+</li>
+        <!---->
+        <li class="release-item">
+  <img class="release-cover" src="imgArtistas/albumParisTexas.jfif" alt="Paris Texas" />
+  <div class="release-info">
+    <strong class="release-title">Paris Texas</strong>
+    <span class="release-meta">Álbum • 2022</span>
+    <div class="album-details">
+      <p>Paris Texas es el segundo álbum de estudio del cantante y compositor mexicano Kevin Kaarl, se lanzó de forma independiente el 25 de agosto de 2022 en México y el 2 de septiembre internacionalmente.​ Consta de 13 pistas originales escritas por Kaarl.</p>
+      <p>Duración total: 53 min.</p>
+    </div>
+  </div>
+  <button class="release-play">▶</button>
+</li>
+
+        <!---->
+        <li class="release-item">
+  <img class="release-cover" src="imgArtistas/albumSanLucas.jfif" alt="San Lucas" />
+  <div class="release-info">
+    <strong class="release-title">San Lucas</strong>
+    <span class="release-meta">Álbum • 2019</span>
+    <div class="album-details">
+      <p>San Lucas es el primer extended play del cantante y compositor mexicano Kevin Kaarl, fue lanzado el 7 de noviembre de 2019 de manera independiente.​ El álbum consta de 7 pistas originales escritas por Kaarl.</p>
+      <p>Duración total: 23 min.</p>
+    </div>
+  </div>
+  <button class="release-play">▶</button>
+</li>
+
+        <!---->
+<li class="release-item">
+  <img class="release-cover" src="imgArtistas/albumHastaElFinDelMundo.jfif" alt="Hasta el fin del mundo" />
+  <div class="release-info">
+    <strong class="release-title">Hasta el fin del mundo</strong>
+    <span class="release-meta">Álbum • 2019</span>
+    <div class="album-details">
+      <p>Hasta el fin del mundo es el álbum debut del cantante y compositor mexicano Kevin Kaarl, fue lanzado el 28 de febrero de 2019 de manera independiente.​ El álbum consta de 12 pistas originales escritas por Kaarl. Incluye canciones como: <em>“Es que yo te quiero a ti”, “Tu nombre”, “Desde el fin del mundo”</em>.</p>
+      <p>Duración total: 48 min.</p>
+    </div>
+  </div>
+  <button class="release-play">▶</button>
+</li>
+
+        <!---->
+      </ul>
+    </section>
+  </main>
+  <script>
+document.querySelectorAll('.release-play').forEach(button => {
+  button.addEventListener('click', () => {
+    const item = button.closest('.release-item');
+    item.classList.toggle('expanded');
+  });
+});
+</script>
+</body>
 </html>

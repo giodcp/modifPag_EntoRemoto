@@ -1,23 +1,43 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Artistas favoritos</title>
+    <title>Artistas</title>
     <link href="https://fonts.googleapis.com/css2?family=Lato&family=Montserrat&family=Open+Sans&family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="estilos.css">
   </head>
   <body>
-    <h1>Bienvenido a la página de artistas</h1>
-    <p>Aquí encontrarás información sobre tus músicos favoritos.</p>
-    <div class="carrusel">
-        <a href="Discografia Kevin.html">
-        <img src="imgArtistas/kevin_kaarl.jpeg" alt="EL kevin">
-        </a>
-        <a href="">
-        <img src="imgArtistas/Humbe2.jpeg" alt="El Humberto">
-        </a>
-        <a href="">
-        <img src="imgArtistas/Arrolladora.jpg" alt="No se como le ponga Nora xdddd">
-        </a>
+    <h1 style="font-family: 'Times New Roman', Times, serif; color: #1db954;">ARTISTAS</h1>
+    
+    <div class="container mt-4">
+      <div class="d-flex flex-wrap gap-3 jjustify-content-start">
+        <div class="card" style="width: 18rem; background: bisque">
+          <img src="imgArtistas/kevin_kaarl.jpeg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">KEVIN KAARL</h5>
+            <p class="card-text">Kevin Eduardo Hernández Carlos, conocido artísticamente como Kevin Kaarl, es un...</p>
+            <a href="Discografia Kevin.html" class="btn btn-primary" style="background-color: blueviolet;">Saber más</a>
+          </div>
+        </div>
+
+        <div class="card" style="width: 18rem; background: bisque;">
+          <img src="https://static.wixstatic.com/media/e07d55_042b0e5d4694463caf39c16ca983c75e~mv2.jpg/v1/fill/w_568,h_852,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e07d55_042b0e5d4694463caf39c16ca983c75e~mv2.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">HUMBE</h5>
+            <p class="card-text">Destaca en la escena musical por sus letras románticas, baladas clásicas y estilo contemporáneo...</p>
+            <a href="cantanteHumbe.html" class="btn btn-primary" style="background-color: blueviolet;">Saber más</a>
+          </div>
+        </div>
+
+        <div class="card" style="width: 18rem; background: bisque;">
+          <img src="https://wichitariverfest.com/wp-content/uploads/2025/03/Screenshot-2025-03-18-at-11.40.50%E2%80%AFAM.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">LA ARROLLADORA</h5>
+            <p class="card-text">La banda El Limón tiene origen en un pueblo de Sinaloa en el municipio de San Ignacio llamado "El limón de los Peraza"... </p>
+            <a href="#" class="btn btn-primary" style="background-color: blueviolet;">Saber más</a>
+          </div>
+        </div>
+      </div>
     </div>
   </body>
 </html>

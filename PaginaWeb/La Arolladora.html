@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>La Arrolladora Banda El Limón</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato&family=Montserrat:wght@700&family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #fff8f0;
+        color: #333;
+      }
+
+      h1 {
+        font-family: "Montserrat", sans-serif;
+        font-weight: bold;
+        color: #b91c1c;
+      }
+
+      .card {
+        border-radius: 15px;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .extra-content {
+        display: none;
+        margin-top: 10px;
+        font-size: 0.95rem;
+      }
+
+      .expanded .extra-content {
+        display: block;
+      }
+
+      .btn-outline-secondary:hover {
+        background-color: #b91c1c;
+        color: white;
+      }
+
+      .btn-outline-danger:hover {
+        background-color: #ef4444;
+        color: white;
+      }
+
+      hr {
+        border: 1px solid #ddd;
+      }
+
+      section {
+        background: linear-gradient(135deg, #b91c1c, #f59e0b);
+        color: white;
+        border-radius: 20px;
+      }
+    </style>
+	<link rel="stylesheet" href="estilos.css"></link>
+  </head>
+  <body>
+
+    <main>
+      <!-- Encabezado -->
+      <section class="py-5 text-center container">
+        <div class="row py-lg-5">
+          <div class="col-lg-8 mx-auto">
+            <h1 class="fw-light">La Arrolladora Banda El Limón</h1>
+            <p class="lead">
+             La Arrolladora Banda El Limón de René Camacho es una de las
+              agrupaciones más reconocidas de la música regional mexicana.
+              Originaria de Mazatlán, Sinaloa, ha dejado huella con su estilo
+              inconfundible, mezclando el romanticismo, el desamor y el ritmo
+              alegre que caracteriza a la banda sinaloense. <br /><br />
+              Con más de 50 años de trayectoria, han conquistado a millones de
+              seguidores en México, Estados Unidos y Latinoamérica.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Álbumes -->
+      <div class="album py-5 bg-body-tertiary">
+        <div class="container">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+            <!-- ALBUM 1 -->
+            <div class="col">
+              <div class="card shadow-sm" id="Todo-depende-de-ti-card">
+                <img
+                  src="https://i.ytimg.com/vi/oKulManKJEw/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDrggSHzYfHiF5iPCR_08bECek_Uw"
+                  class="card-img-top"
+                  alt="Todo depende de ti"
+                  style="height: 225px; object-fit: cover"
+                />
+                <div class="card-body">
+			
+                  <p class="card-text">
+                    <strong>Todo depende de ti</strong><br />
+                    Un disco que mezcla el amor, el dolor y la esperanza con el
+                    sonido inconfundible de La Arrolladora.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <div class="btn-group">
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-outline-secondary"
+                        onclick="expandCard('Todo-depende-de-ti-card')"
+                      >
+                        Acerca de este álbum
+                      </button>
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-outline-danger"
+                        onclick="collapseCard('Todo-depende-de-ti-card')"
+                      >
+                        Cerrar
+                      </button>
+                    </div>
+                  </div>
+                  <div class="extra-content">
+                    <hr />
+                    <h5>Más sobre el álbum</h5>
+                    <p>
+                     Publicado en 2010, “Todo Depende de Ti” contiene temas que
+                      se convirtieron en himnos de desamor como “Ya Es Muy Tarde”
+                      y “La Suata”. Este disco marcó una etapa importante para
+                      la agrupación, al posicionarse en los primeros lugares de
+                      popularidad en México y Estados Unidos, reafirmando su
+                      legado musical.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ALBUM 2 -->
+            <div class="col">
+              <div class="card shadow-sm" id="Huele-a-Peligro-card">
+                <img
+                  src="https://i.ytimg.com/vi/kn71CFPqA8g/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCfhPr5lTvf7lrANklyv6TgKPObbQ"
+                  class="card-img-top"
+                  alt="Huele a Peligro"
+                  style="height: 225px; object-fit: cover"
+                />
+                <div class="card-body">
+                  <p class="card-text">
+                    <strong>Huele a Peligro</strong><br />
+                    Un disco lleno de desamor, pasión y ritmos que mezclan lo
+                    clásico de la banda con sonidos actuales.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <div class="btn-group">
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-outline-secondary"
+                        onclick="expandCard('Huele-a-Peligro-card')"
+                      >
+                        Acerca de este álbum
+                      </button>
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-outline-danger"
+                        onclick="collapseCard('Huele-a-Peligro-card')"
+			>
+                        Cerrar
+                      </button>
+                    </div>
+                  </div>
+                  <div class="extra-content">
+                    <hr />
+                    <h5>Más sobre el álbum</h5>
+                    <p>
+                      Lanzado en 2016, “Huele a Peligro” incluye temas que
+                      rápidamente se convirtieron en éxitos radiales. Canciones
+                      como “Me va a pesar” y “Calidad y cantidad” destacan por
+                      su interpretación intensa y los arreglos tradicionales de
+                      metales que caracterizan a la agrupación.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ALBUM 3 -->
+            <div class="col">
+              <div class="card shadow-sm" id="Secretos-de-mi-Memoria-card">
+                <img
+                  src="https://i.ytimg.com/vi/pbDuEBrMD34/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDVpkcSs_xXLyMlyh3lG3KctOoa8A"
+                  class="card-img-top"
+                  alt="Oportunidad"
+                  style="height: 225px; object-fit: cover"
+                />
+                <div class="card-body">
+                  <p class="card-text">
+                    <strong>Secretos de mi Memoria</strong><br />
+                   Un álbum cargado de sentimiento, que mezcla el desamor con
+                    melodías suaves y letras profundas.
+
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <div class="btn-group">
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-outline-secondary"
+                        onclick="expandCard('Secretos-de-mi-Memoria-card')"
+                      >
+                        Acerca de este álbum
+                      </button>
+                     <button
+                        type="button"
+                        class="btn btn-sm btn-outline-danger"
+                        onclick="collapseCard('Secretos-de-mi-Memoria-card')"
+			>
+                        Cerrar
+                      </button>
+                    </div>
+                  </div>
+                  <div class="extra-content">
+                    <hr />
+                    <h5>Más sobre el álbum</h5>
+                    <p>
+                      “Secretos de mi Memoria” es una producción lanzada en 2015
+                      que muestra el lado más nostálgico de La Arrolladora.
+                      Incluye éxitos como “Lo Hiciste Otra Vez” y “El Final de
+                      Nuestra Historia”, canciones que reflejan la madurez
+                      musical y emocional del grupo. Con su estilo clásico,
+                      consolidó a la banda como una de las favoritas del
+                      regional mexicano.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        function expandCard(cardId) {
+          document.getElementById(cardId).classList.add("expanded");
+        }
+
+        function collapseCard(cardId) {
+          document.getElementById(cardId).classList.remove("expanded");
+        }
+      </script>
+    </main>
+  </body>
+</html>
+

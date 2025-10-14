@@ -1,0 +1,226 @@
+:root{
+  --bg-start: #0b1b3a;
+  --bg-end: #3b1b5a;
+  --card-bg: rgba(255,255,255,0.04);
+  --accent: #8be3ff;
+  --muted: rgba(255,255,255,0.7);
+  --glass: rgba(255,255,255,0.06);
+  --radius: 12px;
+  --max-width: 1100px;
+  --gap: 16px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background: linear-gradient(180deg,var(--bg-start),var(--bg-end));
+  color: #fff;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  display:flex;
+  justify-content:center;
+  padding:32px 16px;
+}
+
+.artist-page{
+  width:100%;
+  max-width:var(--max-width);
+}
+
+/* Hero */
+.artist-hero{
+  position:relative;
+  border-radius:var(--radius);
+  overflow:hidden;
+  margin-bottom:24px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.02), transparent);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+.hero-bg{
+  position:absolute;
+  inset:0;
+  background: linear-gradient(120deg, rgba(11,27,58,0.9), rgba(59,27,90,0.85));
+  backdrop-filter: blur(6px);
+  z-index:0;
+}
+
+/* Hero content layout */
+.hero-content{
+  position:relative;
+  display:flex;
+  gap:var(--gap);
+  align-items:center;
+  padding:28px;
+  z-index:1;
+}
+
+.artist-photo{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid rgba(255,255,255,0.06);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+  background: linear-gradient(135deg,#222,#444);
+}
+
+.hero-bg {
+  background: linear-gradient(120deg, rgba(11,27,58,0.9), rgba(59,27,90,0.85)),
+              url("imgArtistas/kevin2.png") center/cover no-repeat;
+  filter: brightness(0.8);
+}
+
+.artist-meta{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.artist-name{
+  margin:0;
+  font-size:28px;
+  letter-spacing:0.4px;
+}
+
+.followers{
+  margin:0;
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* Controls */
+.controls{
+  margin-top:10px;
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+
+.play-btn{
+  background:var(--accent);
+  color:#012;
+  border:none;
+  padding:10px 14px;
+  border-radius:999px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow: 0 6px 18px rgba(11,27,58,0.6);
+}
+
+.follow-btn, .share-btn{
+  background:var(--glass);
+  color:#fff;
+  border:1px solid rgba(255,255,255,0.06);
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* Releases section */
+.releases{margin-top:8px}
+.section-title{
+  margin:0 0 12px 0;
+  font-size:18px;
+  padding-left:6px;
+}
+
+.release-list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:12px;
+}
+
+.release-item{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:10px;
+  border-radius:10px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  border:1px solid rgba(255,255,255,0.03);
+}
+
+.release-cover{
+  width:64px;
+  height:64px;
+  object-fit:cover;
+  border-radius:8px;
+  flex:0 0 64px;
+}
+
+.release-info{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+}
+
+.release-title{
+  font-size:15px;
+  color:#fff;
+}
+
+.release-meta{
+  font-size:13px;
+  color:var(--muted);
+}
+
+.album-details {
+  display: none;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.4;
+  animation: fadeIn 0.3s ease;
+}
+
+.release-item:hover {
+  transform: scale(1.03);
+  transition: transform 0.3s ease, background 0.3s ease;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.release-item.expanded {
+  background: rgba(255, 255, 255, 0.08);
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+
+.release-item.expanded .album-details {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Play button on each item */
+.release-play{
+  background:transparent;
+  color:var(--accent);
+  border:1px solid rgba(139,227,255,0.12);
+  padding:8px 10px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* Responsive behavior */
+@media(min-width:800px){
+  .release-list{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .hero-content{
+    padding:36px;
+  }
+
+  .artist-photo{width:150px;height:150px}
+  .artist-name{font-size:34px}
+}
